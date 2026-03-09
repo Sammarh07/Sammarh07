@@ -92,7 +92,7 @@ export default function HomePage() {
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {siteConfig.home.testimonials.items.map((item) => (
               <blockquote key={item.name} className="surface p-6">
-                <p className="text-sm leading-relaxed text-brand-gray">"{item.quote}"</p>
+                <p className="text-sm leading-relaxed text-brand-gray">&ldquo;{item.quote}&rdquo;</p>
                 <footer className="mt-4">
                   <p className="font-medium">{item.name}</p>
                   <p className="text-xs uppercase tracking-wider text-brand-gray">{item.role}</p>
